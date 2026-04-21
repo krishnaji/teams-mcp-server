@@ -1,0 +1,6 @@
+fastmcp[azure]
+httpx
+pydantic-settings
+fastapi
+uvicorn
+aiohttp
